@@ -1,0 +1,112 @@
+
+.input{
+            width: 340px;
+}
+     .peatures{
+    width: 100%;
+}
+        .div1,
+        .div2{
+            display: inline-block;
+            width: 100%;
+            margin-right: 10px;
+            vertical-align: top;
+            margin-right: 0px;
+        }
+        
+        
+            .channnelimage{
+            width: 35px;
+            display: inline-block;
+            vertical-align: top;
+          
+        }
+        .video-info{
+           
+            width: 200px;
+            margin: 0%;
+            margin-top: 0%;
+            font-family: Arial, roboto;
+           
+        }
+        .i{
+width:100% ;
+border-radius: 50px ;
+
+        }
+        .titel{
+            margin: 0%;
+            margin-bottom: 15px;
+        }
+   
+    
+    .peatures2{
+            width: 100%
+    }
+   
+.titel2{
+    
+    margin: 0%;
+    margin-bottom: 15px;
+
+}
+.i2{
+width: 50px;
+border-radius: 50px;
+}
+.video-arthur{
+    font-size: 13px;
+    color: rgb(77, 76, 76);
+  
+    
+}
+.grid{
+    display: grid; grid-template-columns: 50px 1fr;
+    align-items: start;
+}
+.grid-div{
+     display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 9px;
+  row-gap: 40px;
+}
+/*mobile*/
+@media (max-width: 600px) {
+    .grid-div{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}  
+
+/*laptop*/
+@media(min-width: 601px) and (max-width: 999px) { 
+     .grid-div{
+        grid-template-columns: 1fr 1fr 1fr;}
+     }
+     /*desktop*/
+@media(min-width: 1400px){
+    .grid-div{
+        grid-template-columns: repeat(5, 1fr);;
+    }
+}
+.DHRUV{
+    margin-top: 30px;
+    color: rgb(249, 253, 253);
+    background-color: rgb(6, 188, 249);
+    display: inline-block;
+}
+.video-time{
+    background-color: rgb(9, 9, 9);
+    color: #fcfbfb;
+    position: absolute;
+    bottom: 10px;
+    right: 5px;
+    padding: 3px;
+    border-radius: 4px;
+    font-weight: 500;
+    font-family: roboto,Arial, Helvetica, sans-serif;
+}
+.thumbnail-row{
+    position: relative;
+    margin-bottom: 10px;
+
+}

@@ -1,0 +1,156 @@
+.header{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-style:solid ;
+    border-bottom-color: rgb(228, 228, 228);
+     z-index: 100;
+}
+.middelsection{
+   
+   margin-right: 35px;
+   margin-left: 70px;
+   max-width: 500px;
+   flex: 1;
+   display: flex;
+   align-items: center;
+   flex-shrink: 0;
+}
+.rightsection{
+        width: 200px;
+        box-sizing: border-box;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-right: 20px;
+flex-shrink: 0;
+}
+.leftsection{
+    display: flex;
+    align-items: center;
+    
+}
+.menu{
+    height: 22px;
+     margin:  25px;
+} 
+.logo{
+    height: 20px;
+}
+.voice{
+height: 34px;
+width: 40px;
+border-radius: 20px;
+border: none;
+ background-color: rgb(236, 234, 234);
+}
+.voice-icon{
+    height: 24px;
+  
+   
+}
+.search{
+    height: 34px;
+    width: 60px;
+background-color: rgb(245, 248, 249);
+outline: none;
+border-width: 1px;
+border-style: solid;
+margin-right: 10px;
+margin-left: -1px;
+position: relative;
+}
+.search:hover{
+    background-color: rgb(232, 232, 232);
+}
+input{
+    flex: 1;
+    height: 34px;
+    padding-left: 10px;
+    font-size: 16px;
+    border-style: solid;
+    border-color: rgb(11, 135, 243);
+    border-width: 1px;
+    border-radius: 2px;
+    box-shadow: inset 1px 2px 5px rgb(0 0 0 0.1);
+}
+.input::placeholder{
+    font-family: arial,roboto;
+}
+input:focus {
+  background-color: white;
+  color: black;
+  outline: none;
+  border: 1px solid ; 
+}
+.search-icon{
+    height: 25px;
+
+}
+.upload{
+    height: 25px;
+}
+.apps{
+    height: 25px;
+}
+.notifications{
+    height: 25px;
+}
+.image{
+    height: 35px;
+     width: 35px;
+    border-radius: 100%;
+}
+.notifications-store{
+    position:relative ;
+ 
+}
+.notifications-top{
+    position: absolute;
+       top: -2px;
+       right: 0;
+       color: rgb(250, 248, 248);
+       background-color: crimson;
+       font-family: roboto, arial;
+       font-size: 10px;
+       padding-left: 4px;
+       padding-right: 4px;
+       padding-bottom: 2px;
+       padding-top: 2px;
+       border-radius: 100%;
+}
+ .search .search-tool,.voice .search-tool{
+    top: 100%;
+position: absolute;
+color: white;
+background-color: gray;
+padding-left: 8px ;
+padding-right: 8px;
+padding-top: 4px;
+padding-bottom: 4px;
+border-radius: 5px;
+font-size: 12px;
+bottom: 4;
+opacity: 0;
+transition: opacity 0.15s;
+pointer-events: none;
+white-space:nowrap;
+
+}
+.search , .voice{
+position: relative;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.search:hover .search-tool , .voice:hover .search-tool{
+    opacity: 1;
+}
